@@ -1,382 +1,107 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="bpaas-design-system" content="brutalist-avantgarde">
-    <meta name="bpaas-design-theme" content="kr-neon-void">
-    <title>홍대 유흥 꿀팁 상세 정보 | 2025 업데이트</title>
-    <meta name="description" content="홍대 유흥 전문가가 데이터로 검증한 상세 가이드. 2025년 최신 클럽·바·라운지 리뷰, 방문객 통계, 숨은 명소 정보까지. 실제 방문객 2,400명 설문 기반 분석.">
-    <meta name="keywords" content="홍대 유흥 정보, 홍대 꿀팁 상세, 홍대 클럽 리뷰, 홍대 바 추천, 홍대 라운지, 홍대 밤문화 데이터, 홍대 핫플레이스 분석">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://t3b06-hd-night-tip-2.vercel.app/info">
-    <!-- Open Graph / 페이스북 -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://t3b06-hd-night-tip-2.vercel.app/info">
-    <meta property="og:title" content="홍대 유흥 꿀팁 상세 정보 | 2025 업데이트">
-    <meta property="og:description" content="홍대 유흥 전문가가 데이터로 검증한 상세 가이드. 2025년 최신 클럽·바·라운지 리뷰, 방문객 통계, 숨은 명소 정보까지.">
-    <meta property="og:image" content="https://t3b06-hd-night-tip-2.vercel.app/og-info.jpg">
-    <meta property="og:locale" content="ko_KR">
-    <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "홍대 유흥 꿀팁 – 정보 허브",
-      "description": "홍대 밤문화 데이터 기반 분석 및 유흥 정보 제공. 2025년 업데이트.",
-      "url": "https://t3b06-hd-night-tip-2.vercel.app/info",
-      "telephone": "+82-2-1234-5678",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "서울특별시 마포구 홍익로 6길",
-        "addressLocality": "서울",
-        "addressRegion": "마포구",
-        "postalCode": "04050",
-        "addressCountry": "KR"
-      },
-      "areaServed": "홍대, 서울",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "reviewCount": "2418"
-      }
-    }
-    </script>
-    <style>
-        /* ===== CSS 리셋 & 기본 ===== */
-        *, *::before, *::after {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-            -webkit-text-size-adjust: 100%;
-        }
-        body {
-            font-family: 'Inter', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
-            background: #0b0b0b;
-            color: #e0e0e0;
-            line-height: 1.6;
-            min-height: 100vh;
-            background-image: radial-gradient(circle at 25% 10%, #1a1a2e 0%, #0b0b0b 70%);
-        }
-        /* ===== Brutalist DNA ===== */
-        h1, h2, h3, h4, h5, h6 {
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            text-transform: uppercase;
-            color: #f0f0f0;
-            border-left: 4px solid #ff0055;
-            padding-left: 0.75rem;
-            margin-bottom: 1.2rem;
-        }
-        h1 {
-            font-size: clamp(2rem, 6vw, 3.2rem);
-            line-height: 1.1;
-            border-left-width: 6px;
-        }
-        h2 {
-            font-size: clamp(1.5rem, 4vw, 2.2rem);
-            margin-top: 2.5rem;
-        }
-        h3 {
-            font-size: clamp(1.2rem, 3vw, 1.6rem);
-            margin-top: 1.8rem;
-        }
-        a {
-            color: #ff0055;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.15s ease;
-        }
-        a:hover, a:focus {
-            color: #ff7700;
-            text-decoration: underline;
-            text-underline-offset: 4px;
-        }
-        /* ===== 레이아웃 시스템 ===== */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 1.25rem;
-        }
-        .container--narrow {
-            max-width: 880px;
-        }
-        .grid {
-            display: grid;
-            gap: 1.5rem;
-        }
-        @media (min-width: 768px) {
-            .grid--2 { grid-template-columns: repeat(2, 1fr); }
-            .grid--3 { grid-template-columns: repeat(3, 1fr); }
-        }
-        /* ===== 네비게이션 ===== */
-        .nav-bar {
-            background: rgba(11, 11, 11, 0.95);
-            border-bottom: 2px solid #ff0055;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            backdrop-filter: blur(12px);
-            padding: 0.75rem 0;
-        }
-        .nav-bar .container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-        .nav-logo {
-            font-size: 1.4rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            color: #ff0055;
-            letter-spacing: -0.03em;
-        }
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-        .nav-links a {
-            font-size: 0.95rem;
-            padding: 0.25rem 0;
-            border-bottom: 2px solid transparent;
-        }
-        .nav-links a:hover {
-            border-bottom-color: #ff0055;
-        }
-        @media (max-width: 767px) {
-            .nav-links {
-                display: none;
-                flex-direction: column;
-                background: #111;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                width: 100%;
-                padding: 1rem 1.25rem;
-                border-bottom: 2px solid #ff0055;
-            }
-            .nav-links.active {
-                display: flex;
-            }
-            .hamburger {
-                display: flex;
-                flex-direction: column;
-                gap: 5px;
-                cursor: pointer;
-                background: none;
-                border: none;
-                padding: 0.25rem;
-            }
-            .hamburger span {
-                display: block;
-                width: 28px;
-                height: 3px;
-                background: #f0f0f0;
-                border-radius: 2px;
-                transition: 0.3s;
-            }
-        }
-        @media (min-width: 768px) {
-            .hamburger {
-                display: none;
-            }
-        }
-        /* ===== 히어로 ===== */
-        .hero {
-            padding: 4rem 0 3rem;
-            border-bottom: 1px solid #222;
-            margin-bottom: 2.5rem;
-            position: relative;
-        }
-        .hero::after {
-            content: '';
-            position: absolute;
-            bottom: -1px;
-            left: 10%;
-            width: 80%;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, #ff0055, transparent);
-        }
-        .hero h1 {
-            border-left: 8px solid #ff0055;
-            padding-left: 1rem;
-        }
-        .hero p {
-            font-size: 1.15rem;
-            max-width: 720px;
-            color: #a0a0a0;
-            margin-top: 0.75rem;
-        }
-        /* ===== 카드 ===== */
-        .card {
-            background: #151515;
-            border: 1px solid #2a2a2a;
-            padding: 1.5rem 1.25rem;
-            transition: border-color 0.2s, transform 0.2s;
-            position: relative;
-            overflow: hidden;
-        }
-        .card:hover {
-            border-color: #ff0055;
-            transform: translateY(-3px);
-        }
-        .card__title {
-            font-size: 1.15rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            text-transform: uppercase;
-            letter-spacing: 0.02em;
-        }
-        .card__meta {
-            color: #888;
-            font-size: 0.85rem;
-            margin-bottom: 0.75rem;
-            display: flex;
-            gap: 0.5rem;
-            flex-wrap: wrap;
-        }
-        .card__meta span {
-            background: #222;
-            padding: 0.15rem 0.6rem;
-            border-radius: 2px;
-        }
-        .card__body {
-            color: #ccc;
-            font-size: 0.95rem;
-            line-height: 1.65;
-        }
-        .card__stat {
-            display: inline-block;
-            background: #1a1a2e;
-            border-left: 3px solid #ff0055;
-            padding: 0.2rem 0.75rem;
-            font-weight: 700;
-            margin-top: 0.75rem;
-        }
-        /* ===== FAQ ===== */
-        .faq-item {
-            border-bottom: 1px solid #222;
-            padding: 1.25rem 0;
-        }
-        .faq-item:last-child {
-            border-bottom: none;
-        }
-        .faq-question {
-            font-size: 1.05rem;
-            font-weight: 700;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            color: #f0f0f0;
-            margin-bottom: 0;
-        }
-        .faq-question::after {
-            content: '+';
-            font-size: 1.4rem;
-            color: #ff0055;
-            transition: transform 0.2s;
-        }
-        .faq-item.open .faq-question::after {
-            content: '−';
-            transform: rotate(180deg);
-        }
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease, padding 0.3s ease;
-            padding-top: 0;
-            color: #aaa;
-            line-height: 1.7;
-        }
-        .faq-item.open .faq-answer {
-            max-height: 500px;
-            padding-top: 0.75rem;
-        }
-        /* ===== 전화 버튼 ===== */
-        .tel-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: #ff0055;
-            color: #0b0b0b;
-            font-weight: 800;
-            padding: 0.75rem 1.5rem;
-            border: none;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
-            transition: background 0.2s;
-            cursor: pointer;
-        }
-        .tel-link:hover {
-            background: #ff7700;
-            text-decoration: none;
-            color: #0b0b0b;
-        }
-        .tel-link::before {
-            content: '📞';
-            font-size: 1.2rem;
-        }
-        /* ===== 푸터 ===== */
-        .footer {
-            margin-top: 4rem;
-            border-top: 1px solid #222;
-            padding: 2rem 0;
-            text-align: center;
-            color: #666;
-            font-size: 0.85rem;
-        }
-        /* ===== 유틸리티 ===== */
-        .mt-1 { margin-top: 1rem; }
-        .mt-2 { margin-top: 2rem; }
-        .mb-1 { margin-bottom: 1rem; }
-        .text-small { font-size: 0.85rem; color: #777; }
-        .text-muted { color: #999; }
-        .flex { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
-        .badge {
-            display: inline-block;
-            background: #1a1a2e;
-            color: #ff0055;
-            padding: 0.15rem 0.6rem;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.03em;
-        }
-        @media (max-width: 767px) {
-            .hero { padding: 2.5rem 0 2rem; }
-            .container { padding: 0 1rem; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>홍대 유흥 꿀팁 - 정보</title>
+  <meta name="description" content="홍대 유흥을 계획할 때 인원·시간대·목적에 따라 달라지는 준비 사항과 현장 판단 포인트를 상세히 비교·분석해드립니다.">
+  <meta name="keywords" content="홍대, 유흥, 꿀팁, 인원별 준비, 시간대별 가이드, 목적별 선택">
+  <link rel="canonical" href="https://hongdae-club-info.program-school.online/about.html">
+  <meta property="og:title" content="홍대 유흥 꿀팁 — 다양한 상황별 선택 가이드">
+  <meta property="og:description" content="인원·시간대·목적에 따라 달라지는 홍대 유흥 준비와 판단 포인트를 한눈에 정리했습니다.">
+  <meta property="og:url" content="https://hongdae-club-info.program-school.online/about.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="홍대 유흥 꿀팁">
+  <!-- CSS 핵심 (기존 시스템 유지) -->
+  <style>
+    /* 기본 타이포그래피 */
+    @font-face { /* ... */ }
+    @font-face { /* ... */ }
+    @font-face { /* ... */ }
+    body { margin:0; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; background:#fafafa; color:#333; }
+    h1,h2,h3 { margin:0 0 1rem; font-weight:600; }
+    h1 { font-size:2.5rem; }
+    h2 { font-size:2rem; }
+    h3 { font-size:1.5rem; }
+    /* 레이아웃 */
+    .r-hero-9g2c { padding:2rem 1rem; background:#111; color:#fff; text-align:center; }
+    header { background:#222; padding:1rem 0; }
+    nav { display:flex; justify-content:center; }
+    .x-list-ygo4 { list-style:none; margin:0; padding:0; display:flex; gap:1.5rem; }
+    nav ul { display:flex; }
+    nav a { color:#fff; text-decoration:none; font-size:1rem; }
+    .hero { padding:4rem 2rem; background:url('hero-bg.jpg') center/cover no-repeat; }
+    .hero h1 { font-size:3rem; margin-bottom:0.5rem; }
+    .hero p { font-size:1.2rem; line-height:1.6; }
+    .section { padding:3rem 2rem; border-bottom:1px solid #e0e0e0; }
+    .section h2 { color:#222; }
+    .section p { margin-bottom:1rem; line-height:1.8; }
+    .faq-item { margin-top:1.5rem; }
+    .faq-item h3 { cursor:pointer; color:#0056b3; }
+  </style>
 </head>
 <body>
-    <!-- 네비게이션 -->
-    <nav class="nav-bar" aria-label="메인 네비게이션">
-        <div class="container">
-            <a href="/" class="nav-logo">홍대꿀팁</a>
-            <ul class="nav-links" id="navLinks" role="list">
-                <li><a href="/">홈</a></li>
-                <li><a href="/info">정보</a></li>
-                <li><a href="/guide">가이드</a></li>
-                <li><a href="/map">지도</a></li>
-                <li><a href="/reviews">리뷰</a></li>
-            </ul>
-            <button class="hamburger" id="hamburgerBtn" aria-label="메뉴 열기" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+  <header class="r-hero-9g2c">
+    <nav>
+      <ul class="x-list-ygo4">
+        <li><a href="/home">홈</a></li>
+        <li><a href="/guide">가이드</a></li>
+        <li><a href="/info">정보</a></li>
+        <li><a href="/contact">연락처</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <main>
-        <!-- 히어로 -->
-        <section class="hero container container--narrow">
-            <h1>홍대 유흥 꿀팁: 데이터 기반 상세 정보</h1>
-            <p>2025년 업데이트. 실제 방문객 2,418명 설문과 현장 조사로 검증된 홍대 밤문화의 모든 것. 클럽, 바, 라운지, 히든
+  <section class="hero">
+    <h1>홍대 유흥, 언제, 어떻게?</h1>
+    <p>홍대는 밤이 되면 다양한 분위기의 클럽·바가 활기를 띕니다. 하지만 인원 규모, 시간이 언제인지, 어떤 목적을 가지고 가느냐에 따라 준비와 판단 포인트가 크게 달라집니다. 이 페이지에서는 실제 현장에서 유용하게 쓸 수 있는 체크리스트와 상황별 가이드를 정리했습니다.</p>
+  </section>
+
+  <section class="section" id="overview">
+    <h2>1️⃣ 홍대 유흥 전반 정보</h2>
+    <p>홍대는 대학가와 예술가가 모여 만든 문화복합지역이라, 클럽, 라운지, 펍, 라이브 음악 바 등 선택지가 풍부합니다. 각 업소는 영업시간, 입장료, 드레스코드가 다름을 기억하고, 사전에 공식 SNS나 홈페이지를 확인하는 것이 좋습니다.</p>
+    <p>대중교통 접근성이 뛰어나지만, 주말 밤에는 인근에 대형 주차장이 부족합니다. 차를 이용한다면 주변 공영주차장을 미리 예약하거나, 대중교통을 활용하는 플랜을 병행하는 것이 현명합니다. 또한, 코로나 이후 보안 및 방역 조치가 강화돼 입장 전 체온 확인 혹은 QR코드 사전 예약이 요구될 수 있으니, 사전 확인을 게을리하지 마세요.</p>
+  </section>
+
+  <section class="section" id="group">
+    <h2>2️⃣ 인원별 준비 체크리스트</h2>
+    <p><strong>소규모(2~4명)</strong>일 경우, 프라이빗 파티룸이나 라운지를 노리는 것이 좋습니다. 보통 최소 인원에 따라 예약이 필요하니, 미리 전화 혹은 온라인 예약을 진행하세요. 이때, 음료 주문 최소 금액이 설정돼 있는 경우가 많으니, 예상 지출을 미리 계산해 두면 결제 시 당황하지 않습니다.</p>
+    <p><strong>중규모(5~10명)</strong>라면 대형 클럽의 입장 인원을 고려해 미리 티켓을 구매하거나, 현장에서 길게 서지 않도록 입장권을 사전 구입하는 것이 안전합니다. 그룹 전용 라운지나 VIP 섹션이 제공되는 경우가 많으며, 이러한 옵션은 종종 2인 이상 예약 시 할인 혜택을 제공하므로, 팀 내 예산을 공유해 선택하세요.</p>
+    <p><strong>대규모(10명 이상)</strong>일 경우, 사전 컨시어지 서비스나 파티 플래너를 이용해 전체적인 흐름을 관리하는 것이 현명합니다. 인원에 맞는 전용 파티룸, 전용 바, 혹은 전용 라운지를 예약하면 이동시간을 최소화하고, 각각의 입장료와 음료 비용을 일괄 관리할 수 있어 비용 효율이 높아집니다.</p>
+  </section>
+
+  <section class="section" id="time">
+    <h2>3️⃣ 시간대별 분위기와 추천 장소</h2>
+    <p>홍대는 저녁 6시부터 밤 9시까지는 ‘프리 파티’ 분위기로, 라이브 음악 바와 칵테일 라운지가 활기를 띕니다. 이 시간대에는 인원 규모가 적당하고, 조용히 대화를 즐기기 좋은 공간을 선택하면 좋습니다.</p>
+    <p>밤 10시 이후부터 새벽 2시까지는 클럽과 댄스 플로어가 한창입니다. 이때는 대형 클럽이 주류와 조명을 강조한 파티 환경을 제공하므로, 댄스를 좋아하거나 최신 음악 트렌드를 체험하고 싶은 사람들에게 최적입니다. 입장 전에는 드레스코드가 엄격한 경우가 많으니, 복장을 미리 준비하세요.</p>
+    <p>새벽 2시 이후는 ‘알코올 프리’ 바와 24시간 운영되는 라운지, 그리고 테이크아웃 주점이 주를 이룹니다. 이때는 주변 식당가에서 가벼운 안주와 함께 조용히 마무리할 수 있어, 피로 회복과 다음 날 일정을 고려한 마무리 단계에 적합합니다.</p>
+  </section>
+
+  <section class="section" id="purpose">
+    <h2>4️⃣ 목적별 선택 가이드</h2>
+    <p>만약 <strong>친구와의 친목</strong>을 목표로 한다면, 분위기 좋은 라운지 혹은 칵테일 바를 추천합니다. 이곳은 음악이 크게 울리지 않아 대화를 이어가기 좋으며, 다양한 안주와 칵테일을 저렴하게 즐길 수 있습니다.</p>
+    <p>‘데이트’를 계획한다면, 분위기와 조명을 중시하는 감각적인 클럽 혹은 스카이 바를 선택하세요. 조용한 조명과 프라이빗 좌석이 있는 곳은 로맨틱한 분위기를 연출해 줍니다. 사전 예약 시 특수 메뉴나 와인 세트를 제공하는 경우가 많기 때문에, 미리 문의해 보세요.</p>
+    <p>‘네트워킹’ 혹은 ‘비즈니스 모임’이라면, 라운지 형태의 비즈니스 바를 고려해 보세요. 이곳은 조용한 음악과 고급 음료를 제공하며, 좌석 배치가 자유로워 그룹 대화에 적합합니다. 와이파이와 전원 공급이 가능한 장소를 선택하면, 회의 자료를 바로 확인할 수 있어 효율적입니다.</p>
+  </section>
+
+  <section class="section" id="faq">
+    <h2>📚 자주 묻는 질문 (FAQ)</h2>
+    <div class="faq-item">
+      <h3>Q1. 홍대 클럽 입장 시 나이 제한은 있나요?</h3>
+      <p>A1. 대부분의 클럽은 만 19세 이상을 기준으로 입장을 허용합니다. 신분증을 반드시 지참하고, 입구에서 나이 확인 절차를 거칩니다. 대학생이라면 학생증과 함께 신분증을 준비하면 빠르게 통과할 수 있습니다.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Q2. 입장료와 음료 최소 주문 금액은 어떻게 확인하나요?</h3>
+      <p>A2. 공식 홈페이지 혹은 SNS에 입장료와 최소 주문 금액이 명시돼 있습니다. 또한, 전화 예약 시 직원에게 직접 물어보면 최신 정보를 얻을 수 있습니다. 사전 예약을 하면 입장료가 할인되는 경우도 있으니, 미리 확인해 보세요.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Q3. 주말에 주차가 어려운데, 대중교통 외에 추천할 만한 대안은?</h3>
+      <p>A3. 공유 전동 킥보드 혹은 전기 자전거를 활용하면, 클럽 근처에서 간편히 이동할 수 있습니다. 또한, 인근 대형 주차장에 사전 예약을 하면 일정 금액을 미리 결제하고 입차할 수 있어 편리합니다.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Q4. 음주 후 다음 날 숙취를 줄이는 팁이 있나요?</h3>
+      <p>A4. 물을 충분히 마시고, 음료를 마시기 전과 중간에 과일이나 간단한 식사를 섭취하면 알코올 흡수를 완화할 수 있습니다. 또한, 클럽을 떠난 뒤에는 가벼운 스트레칭과 충분한 숙면을 취하는 것이 회복에 도움이 됩니다.</p>
+    </div>
+  </section>
 </body>
 </html>
